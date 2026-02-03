@@ -4,7 +4,7 @@
 This project presents an end-to-end Global Sales Analysis built using Microsoft Power BI.<br>
 The dashboard analyzes yearly global sales performance across regions, customers, and time, focusing on sales trends, profitability, and business insights.<br>
 
-The project demonstrates data modeling, DAX calculations, and interactive dashboard design, following industry best practices.
+The project demonstrates data modeling, DAX calculations, and interactive dashboard design, following industry best practices.<br>
 ##🎯 Objectives
 
 1) Analyze global sales and profit performance.<br>
@@ -17,7 +17,7 @@ The project demonstrates data modeling, DAX calculations, and interactive dashbo
 1) Microsoft Power BI.<br>
 2) DAX (Data Analysis Expressions).<br>
 3) Data Modeling (Star Schema).<br>
-4) Power Query (ETL).
+4) Power Query (ETL).<br>
 
 ##🗂 Data Model Design
 
@@ -39,7 +39,7 @@ The project follows a Fact & Dimension table approach for scalability and perfor
 * Dim_Customer<br>
 * Dim_Product<br>
 * Dim_Region<br>
-✔ Relationships were created in Model View using a star schema for optimal performance.
+✔ Relationships were created in Model View using a star schema for optimal performance.<br>
 
 ##📅 Custom Calendar Table
 
@@ -52,7 +52,7 @@ A custom calendar table was created to enable:<br>
 * Day<br>
 * Year-over-Year (YoY) analysis<br>
 * Time intelligence calculations<br>
-* This allows accurate trend analysis and KPI calculations.
+* This allows accurate trend analysis and KPI calculations.<br>
 * 
 ##📐 DAX Measures Created
 
@@ -63,7 +63,7 @@ Key measures created using DAX include:<br>
 * Profit Margin (%)<br>
 * Sales YoY Growth<br>
 * Profit YoY Growth<br>
-* These measures power KPIs, cards, and visuals across the dashboard.
+* These measures power KPIs, cards, and visuals across the dashboard.<br>
 
 ##📊 Dashboard Features
 
@@ -80,7 +80,7 @@ Executive Overview Page<br>
 * Year<br>
 * Region<br>
 * Product Category<br>
-✔ Fully interactive and dynamic dashboard design.
+✔ Fully interactive and dynamic dashboard design.<br>
 
 ##🔍 Key Business Insights
 
@@ -101,7 +101,7 @@ Executive Overview Page<br>
 1) Strong understanding of Power BI fundamentals.<br>
 2) Real-world data modeling & DAX usage.<br>
 3) Ability to generate business-driven insights.<br>
-4) Dashboard design with executive storytelling.
+4) Dashboard design with executive storytelling.<br>
 
 ## Author:
 Saqib Yafi
